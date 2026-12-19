@@ -9,4 +9,4 @@ I'm Héber, a software developer focused on backend development, working primari
 
 ### Contact me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-white?style=for-the-badge&color=blue)](https://www.linkedin.com/in/heber-fh-lemes)
+[LinkedIn](https://www.linkedin.com/in/heber-fh-lemes)
